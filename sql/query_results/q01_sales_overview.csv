@@ -1,0 +1,2 @@
+sales_record_count,distinct_customer_count,distinct_order_id_values,product_count,category_count,total_quantity,total_revenue,average_sales_per_record
+1000,947,992,6,5,5435,139399439.65,139399.44
